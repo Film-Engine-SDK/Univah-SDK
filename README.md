@@ -1,5 +1,5 @@
 Modern OpenGL 4.6 C++ Graphics SDK for software developers! 
-Download Hello Univah SDK Demo now from the Microsoft Content Store!!
+Download Hello Univah SDK Demo now from the Microsoft App Store!!
 https://apps.microsoft.com/detail/9P106SGC3SSF?hl=en-us&gl=US&ocid=pdpshare
 <img width="992" height="561" alt="Univah sdk vs game engines" src="https://github.com/user-attachments/assets/ab724f3c-7a6a-40c3-9a3d-d72b1f520d64" />
 <img width="1798" height="1045" alt="hellounivah example" src="https://github.com/user-attachments/assets/2f308f24-2bdb-44be-9a25-6e044757291d" />
