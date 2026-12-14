@@ -5,6 +5,9 @@
 // Matches image_d3a3c3.jpg with two-pass normal micro-detail, pulled/flared
 // struts, segmented inner core, and macro studio lighting.
 // Copyright The Stephanie Michaels Software Company™
+// YOU ARE PROHIBITED FROM USING OUR CODE IN COMPETING SOFTWARES LIKE UNITY, UNREAL, HOUDINI, BLENDER, MAYA WITHOUT CREDITING US 
+// MENTION THE STEPHANIE MICHAELS SOFTWARE COMPANY, UNIVAH FILM ENGINE AND rReligionVFX 
+// Any entity caught ripping off our work will face legal action! We are not bluffing. We have already sued 2 people and won. 
 
 in vec3 fragPos;
 in vec3 fragNormal;
