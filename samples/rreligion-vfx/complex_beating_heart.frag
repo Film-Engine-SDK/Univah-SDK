@@ -4,6 +4,9 @@
 // rReligionVFX — Beating Heart Fragment Shader (Lightweight / No Atmosphere Pass)
 // Copyright The Stephanie Michaels Software Company™
 // Note: Colors are squared in shading, so keep base tissue values around 0.50–0.99.
+// YOU ARE PROHIBITED FROM USING OUR CODE IN COMPETING SOFTWARES LIKE UNITY, UNREAL, HOUDINI, BLENDER, MAYA WITHOUT CREDITING US 
+// MENTION THE STEPHANIE MICHAELS SOFTWARE COMPANY, UNIVAH FILM ENGINE AND rReligionVFX 
+// Any entity caught ripping off our work will face legal action! We are not bluffing. We have already sued 2 people and won. 
 // ============================================================================
 
 // --- Vertex Inputs & Fragment Output ----------------------------------------
